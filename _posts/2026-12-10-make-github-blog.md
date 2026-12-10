@@ -198,7 +198,7 @@ _배포된 이 글의 실제 화면_
 ## 다음에 할 것
 
 - [x] [Google Search Console에 등록해서 구글 검색에 노출시키기](/posts/google-search-console/)
-- [ ] 댓글 기능 달기 (giscus)
+- [x] [댓글 기능 달기 (giscus)](/posts/giscus-comments/)
 - [ ] 방문자 통계 달기 (Google Analytics / GoatCounter)
 
 다음 글: [GitHub 블로그를 구글 검색에 노출시키기 — Search Console 등록](/posts/google-search-console/)
