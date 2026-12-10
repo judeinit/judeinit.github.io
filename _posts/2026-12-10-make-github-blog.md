@@ -60,25 +60,25 @@ Chirpy는 바로 쓸 수 있는 **시작용 템플릿(chirpy-starter)** 을 제�
 
 ### 웹에서 만들기
 
-1. [chirpy-starter](https://github.com/cotes2020/chirpy-starter) 저장소에 들어가서 오른쪽 위 **Use this template** 를 누릅니다.
+**①** [chirpy-starter](https://github.com/cotes2020/chirpy-starter) 저장소에 들어가서 오른쪽 위 **Use this template** 를 누릅니다.
 
 ![chirpy-starter 저장소의 Use this template 버튼](/assets/img/posts/make-github-blog/01-chirpy-starter.jpg){: .shadow }
 _chirpy-starter 저장소의 Use this template 버튼_
 
-2. 펼쳐진 메뉴에서 **Create a new repository** 를 누릅니다.
+**②** 펼쳐진 메뉴에서 **Create a new repository** 를 누릅니다.
 
 ![Create a new repository 선택](/assets/img/posts/make-github-blog/02-use-template-menu.jpg){: .shadow }
 _Create a new repository 선택_
 
-3. **Repository name** 에 `계정이름.github.io` 를 입력하고, 공개 범위는 **Public** 으로 두고 **Create repository** 를 누릅니다.
+**③** **Repository name** 에 `계정이름.github.io` 를 입력하고, 공개 범위는 **Public** 으로 두고 **Create repository** 를 누릅니다.
 
 ![저장소 이름은 반드시 계정이름.github.io](/assets/img/posts/make-github-blog/03-new-repo-form.jpg){: .shadow }
 _저장소 이름은 반드시 계정이름.github.io_
 
 잠시 기다리면 Chirpy 파일이 모두 들어 있는 내 저장소가 만들어집니다.
 
-![만들어진 저장소. 글은 _posts 폴더에 들어갑니다](/assets/img/posts/make-github-blog/04-repo-files.jpg){: .shadow }
-_만들어진 저장소. 글은 _posts 폴더에 들어갑니다_
+![만들어진 저장소. 글은 posts 폴더에 들어갑니다](/assets/img/posts/make-github-blog/04-repo-files.jpg){: .shadow }
+_만들어진 저장소. 글은 posts 폴더에 들어갑니다_
 
 ### 터미널에서 만들기 (GitHub CLI)
 
@@ -129,8 +129,8 @@ avatar: https://github.com/judeinit.png   # 사이드바 프로필 사진
 ```
 
 
-![GitHub에서 본 _config.yml. 웹에서 연필 아이콘을 눌러 바로 수정할 수도 있습니다](/assets/img/posts/make-github-blog/05-config-yml.jpg){: .shadow }
-_GitHub에서 본 _config.yml. 웹에서 연필 아이콘을 눌러 바로 수정할 수도 있습니다_
+![GitHub에서 본 config 파일. 웹에서 연필 아이콘을 눌러 바로 수정할 수도 있습니다](/assets/img/posts/make-github-blog/05-config-yml.jpg){: .shadow }
+_GitHub에서 본 config 파일. 웹에서 연필 아이콘을 눌러 바로 수정할 수도 있습니다_
 
 > `baseurl` 은 `""` 그대로 둡니다. `계정이름.github.io` 저장소는 주소 맨 앞이 곧 블로그이기 때문입니다.
 {: .prompt-tip }
