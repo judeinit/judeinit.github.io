@@ -151,6 +151,25 @@ _반응 버튼과 댓글 입력 창. 방문자는 GitHub으로 로그인해서 �
 > 이건 정상이고, 허락하지 않고 GitHub Discussions에서 직접 댓글을 다는 것도 가능합니다.
 {: .prompt-info }
 
+## 테스트 댓글 달아 보기
+
+설정이 끝났으니 직접 첫 댓글을 달아 봤습니다.
+
+1. 댓글 창의 **GitHub으로 로그인** 을 누릅니다.
+2. GitHub 권한 창에서 **Authorize** 를 누르면 다시 글로 돌아옵니다.
+3. 댓글을 쓰고 **댓글 등록** 을 누릅니다.
+
+![글 아래에 달린 첫 댓글](/assets/img/posts/giscus/10-comment-posted.jpg){: .shadow }
+_첫 댓글이 등록된 모습. 블로그 주인이라 소유자 표시가 붙습니다_
+
+댓글을 달자마자 저장소의 **Discussions** 탭에 이 글의 Discussion이 자동으로 생겼습니다.
+제목은 글의 경로(`posts/giscus-comments/`)이고, giscus 봇이 **Announcements** 카테고리에 만들었습니다.
+
+![저장소 Discussions에 자동으로 생긴 글](/assets/img/posts/giscus/11-discussions.jpg){: .shadow }
+_Discussions → Announcements 에 giscus 봇이 만든 Discussion_
+
+이 Discussion에 달린 댓글이 곧 블로그 댓글입니다. 여기서 댓글을 지우거나 고치면 블로그에도 그대로 반영됩니다.
+
 ## 정리
 
 | 단계 | 어디서 | 할 일 |
