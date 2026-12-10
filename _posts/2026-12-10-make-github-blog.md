@@ -4,10 +4,16 @@ date: 2026-12-10 12:00:00 +0900
 categories: [Blog, GitHub Pages]
 tags: [github-pages, jekyll, chirpy, 블로그]
 pin: true
+image:
+  path: /assets/img/posts/make-github-blog/08-blog-home.jpg
+  alt: 완성된 블로그 첫 화면
 ---
 
 첫 글은 지금 보고 계신 이 블로그를 **어떻게 만들었는지** 정리해 보려고 합니다.
 GitHub 계정만 있으면 무료로, 내 이름이 들어간 `아이디.github.io` 주소의 블로그를 만들 수 있습니다.
+
+![완성된 블로그 — https://judeinit.github.io](/assets/img/posts/make-github-blog/08-blog-home.jpg){: .shadow }
+_완성된 블로그 — https://judeinit.github.io_
 
 ## 왜 GitHub 블로그인가
 
@@ -40,6 +46,9 @@ Jekyll 테마는 많지만, 개발 블로그로는 [Chirpy](https://github.com/c
 - 글 목차(TOC), 코드 하이라이트, 수식, 다이어그램
 - 한국어(`ko-KR`) 지원
 
+![다크 모드 화면. 오른쪽에 글 목차(바로가기)가 자동으로 생깁니다](/assets/img/posts/make-github-blog/10-blog-dark.jpg){: .shadow }
+_다크 모드 화면. 오른쪽에 글 목차(바로가기)가 자동으로 생깁니다_
+
 ## 2. 저장소 만들기
 
 Chirpy는 바로 쓸 수 있는 **시작용 템플릿(chirpy-starter)** 을 제공합니다.
@@ -51,9 +60,25 @@ Chirpy는 바로 쓸 수 있는 **시작용 템플릿(chirpy-starter)** 을 제�
 
 ### 웹에서 만들기
 
-1. [chirpy-starter](https://github.com/cotes2020/chirpy-starter) 저장소에 들어갑니다.
-2. **Use this template → Create a new repository** 를 누릅니다.
-3. Repository name에 `judeinit.github.io` 를 입력하고, **Public** 으로 만듭니다.
+1. [chirpy-starter](https://github.com/cotes2020/chirpy-starter) 저장소에 들어가서 오른쪽 위 **Use this template** 를 누릅니다.
+
+![chirpy-starter 저장소의 Use this template 버튼](/assets/img/posts/make-github-blog/01-chirpy-starter.jpg){: .shadow }
+_chirpy-starter 저장소의 Use this template 버튼_
+
+2. 펼쳐진 메뉴에서 **Create a new repository** 를 누릅니다.
+
+![Create a new repository 선택](/assets/img/posts/make-github-blog/02-use-template-menu.jpg){: .shadow }
+_Create a new repository 선택_
+
+3. **Repository name** 에 `계정이름.github.io` 를 입력하고, 공개 범위는 **Public** 으로 두고 **Create repository** 를 누릅니다.
+
+![저장소 이름은 반드시 계정이름.github.io](/assets/img/posts/make-github-blog/03-new-repo-form.jpg){: .shadow }
+_저장소 이름은 반드시 계정이름.github.io_
+
+잠시 기다리면 Chirpy 파일이 모두 들어 있는 내 저장소가 만들어집니다.
+
+![만들어진 저장소. 글은 _posts 폴더에 들어갑니다](/assets/img/posts/make-github-blog/04-repo-files.jpg){: .shadow }
+_만들어진 저장소. 글은 _posts 폴더에 들어갑니다_
 
 ### 터미널에서 만들기 (GitHub CLI)
 
@@ -103,6 +128,10 @@ social:
 avatar: https://github.com/judeinit.png   # 사이드바 프로필 사진
 ```
 
+
+![GitHub에서 본 _config.yml. 웹에서 연필 아이콘을 눌러 바로 수정할 수도 있습니다](/assets/img/posts/make-github-blog/05-config-yml.jpg){: .shadow }
+_GitHub에서 본 _config.yml. 웹에서 연필 아이콘을 눌러 바로 수정할 수도 있습니다_
+
 > `baseurl` 은 `""` 그대로 둡니다. `계정이름.github.io` 저장소는 주소 맨 앞이 곧 블로그이기 때문입니다.
 {: .prompt-tip }
 
@@ -136,6 +165,9 @@ GitHub에서 **이 워크플로로 배포하도록** 한 번만 설정해 주면
 1. 저장소의 **Settings → Pages** 로 이동합니다.
 2. **Build and deployment → Source** 를 **GitHub Actions** 로 바꿉니다.
 
+![Settings → Pages → Source를 GitHub Actions로](/assets/img/posts/make-github-blog/06-settings-pages.jpg){: .shadow }
+_Settings → Pages → Source를 GitHub Actions로_
+
 이제 `main` 브랜치에 push 할 때마다 자동으로 빌드되고 블로그에 반영됩니다.
 
 ## 6. 올리기
@@ -147,7 +179,13 @@ git push
 ```
 
 저장소의 **Actions** 탭에서 `Build and Deploy` 가 초록색 ✅ 이 되면 완료입니다. 보통 1~2분 걸립니다.
+
+![Actions 탭에서 배포 성공 확인](/assets/img/posts/make-github-blog/07-actions.jpg){: .shadow }
+_Actions 탭에서 배포 성공 확인_
 이제 `https://judeinit.github.io` 에 접속하면 블로그가 보입니다. 🎉
+
+![배포된 이 글의 실제 화면](/assets/img/posts/make-github-blog/09-blog-post.jpg){: .shadow }
+_배포된 이 글의 실제 화면_
 
 ## 앞으로 글 쓰는 법
 
