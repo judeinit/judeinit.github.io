@@ -16,10 +16,10 @@ timezone: Asia/Seoul
 
 title: Jude.init() # the main title
 
-tagline: 개발하며 배운 것을 기록합니다 # it will display as the subtitle
+tagline: QA와 테스트 자동화를 기록합니다 # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Jude의 개발 블로그. Flutter, iOS, 테스트 자동화 등 개발하며 배운 것을 기록합니다.
+  Jude의 QA 블로그. 테스트 설계, 테스트 자동화, 모바일 앱 QA 등 소프트웨어 품질을 지키며 배운 것을 기록합니다.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
