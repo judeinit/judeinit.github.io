@@ -3,7 +3,6 @@ title: "GitHub 블로그 만들기 — Chirpy 테마로 10분 만에 시작하�
 date: 2026-12-10 12:00:00 +0900
 categories: [Blog, GitHub Pages]
 tags: [github-pages, jekyll, chirpy, 블로그]
-pin: true
 image:
   path: /assets/img/posts/make-github-blog/08-blog-home.jpg
   alt: 완성된 블로그 첫 화면
