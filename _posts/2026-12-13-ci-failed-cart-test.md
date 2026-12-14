@@ -1,6 +1,6 @@
 ---
 title: "한 번도 안 돌던 CI를 켰더니 테스트가 깨졌다 — 실패 스크린샷으로 원인 찾기"
-date: 2026-12-14 15:00:00 +0900
+date: 2026-12-13 15:00:00 +0900
 categories: [테스트 자동화, 트러블슈팅]
 tags: [selenium, pytest, github-actions, ci, chrome, 트러블슈팅, 테스트자동화]
 image:
