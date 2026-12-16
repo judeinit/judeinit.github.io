@@ -170,9 +170,40 @@ Selenium 코드만 보고 있을 때는 11초가 걸리는 걸 이상하게 생�
 **3. 기다리기는 도구에게 맡기는 게 안정적이다**
 지난번 CI 실패 때 기다리기 코드를 세 번이나 고쳤습니다. Playwright처럼 대기를 도구가 책임지는 구조라면, 그 시간에 테스트 시나리오를 더 고민할 수 있겠다는 생각이 들었습니다.
 
+## 추가: Selenium 쪽 11초 고치기
+
+글을 올린 뒤 바로 Selenium 프로젝트를 고쳤습니다. 드라이버 전체에 걸던 `implicitly_wait(5)`를 없애고, **필요한 곳에서만 무엇을 기다리는지 적는 명시적 대기**로 바꿨습니다. 대기 코드는 페이지 객체들이 함께 쓰는 `BasePage`에 모았습니다.
+
+```python
+class BasePage:
+    TIMEOUT = 10
+
+    def __init__(self, driver):
+        self.driver = driver
+        self.wait = WebDriverWait(driver, self.TIMEOUT)
+
+    def find(self, locator):
+        """요소가 화면에 보일 때까지 기다렸다가 돌려준다."""
+        return self.wait.until(EC.visibility_of_element_located(locator))
+
+    def find_clickable(self, locator):
+        """요소를 누를 수 있을 때까지 기다렸다가 돌려준다."""
+        return self.wait.until(EC.element_to_be_clickable(locator))
+
+    def count_now(self, locator):
+        """기다리지 않고 지금 화면에 있는 개수를 센다."""
+        return len(self.driver.find_elements(*locator))
+```
+
+| | 고치기 전 | 고친 뒤 |
+|---|---|---|
+| 장바구니 빼기 테스트 | 약 11초 | **약 1.2초** |
+
+CI에 `--durations` 옵션을 붙여 단계별 시간도 찍어 봤습니다. 그랬더니 이번엔 **첫 UI 테스트의 준비(setup)에만 약 13초**가 걸리는 게 보였습니다. 테스트 코드가 아니라 Chrome과 드라이버를 처음 띄우는 시간이고, 실행할 때마다 들쭉날쭉했습니다. 이 부분은 테스트마다 브라우저를 새로 띄우는 구조와도 관련이 있어서, 다음에 따로 살펴보려고 합니다.
+
 ## 다음에 해 볼 것
 
-- Selenium 프로젝트의 암묵적 대기를 정리해서 11초를 줄여 보기
+- Selenium에서 첫 브라우저 실행이 오래 걸리는 원인 살펴보기
 - Playwright의 trace를 일부러 실패를 만들어서 직접 열어 보기
 - 여러 브라우저(Firefox, WebKit)에서 같은 테스트 돌려 보기
 
