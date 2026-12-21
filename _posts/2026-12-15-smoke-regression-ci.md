@@ -169,6 +169,9 @@ jobs:
       run: python -m pytest -v --headless --html=reports/report.html --self-contained-html
 ```
 
+> **업데이트 (12/21)**: 정각 예약은 실행이 몰려 `17 0 * * *`(오전 9시 17분)로 옮겼습니다. 그래도 실제로는 매일 오후 2시쯤 실행돼서, [회귀가 실패하면 이슈가 자동으로 생기게](/posts/regression-failure-issue/) 바꿨습니다.
+{: .prompt-tip }
+
 결과는 `pytest-html` 리포트로 만들어서 아티팩트로 올립니다. 지난번에 만든 **실패 시 스크린샷 자동 저장**도 같은 폴더에 쌓이게 했습니다.
 
 ## 3. 결과
