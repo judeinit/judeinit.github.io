@@ -120,7 +120,7 @@ def test_checkout_with_empty_cart_is_blocked(driver, inventory):
 
 **알려진 문제를 다루는 방법도 테스트 설계의 일부**라는 것도 배웠습니다. 늘 실패하는 테스트가 하나 있으면 진짜 실패가 묻힙니다.
 
-다음에는 Sauce Demo가 일부러 버그를 넣어 둔 `problem_user` 계정으로 같은 테스트를 돌려 보려고 합니다. 이번에 만든 테스트가 버그를 얼마나 잡아내는지 확인할 수 있을 것 같습니다.
+다음 글에서는 Sauce Demo가 일부러 버그를 넣어 둔 `problem_user` 계정으로 같은 테스트를 돌려, [테스트가 버그를 얼마나 잡아내는지 확인했습니다](/posts/problem-user-test/).
 
 ## 참고
 
